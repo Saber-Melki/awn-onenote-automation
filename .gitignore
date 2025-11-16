@@ -1,0 +1,25 @@
+# --- Python bytecode ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Playwright / test artifacts ---
+.playwright/
+
+# --- Environment variables (secrets) ---
+.env
+
+# --- Generated data & exports ---
+data/
+
+# --- IDE / OS junk ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
